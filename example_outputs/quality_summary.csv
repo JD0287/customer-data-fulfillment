@@ -1,0 +1,8 @@
+reason,Freq
+duplicate_id,10
+eligible,500
+invalid_consent,10
+invalid_region,10
+invalid_status,10
+missing_id,10
+not_eligible,500

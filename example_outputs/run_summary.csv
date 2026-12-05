@@ -1,0 +1,2 @@
+input_rows,delivered,excluded,quarantined,status
+1050,500,500,50,SQL_VERIFIED
